@@ -46,6 +46,7 @@ onscroll=function(){
     }   
    }   
 }
+
 function up(){
     scroll({
         top:0,
